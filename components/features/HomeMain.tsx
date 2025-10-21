@@ -8,7 +8,7 @@ import { ChevronDown } from 'lucide-react';
 export function HomeMain() {
 
     return(
-        <div className="w-screen h-screen min-h-screen relative overflow-x-hidden">
+        <div className="w-screen h-screen min-h-screen relative">
             {/** 産技祭文字 */}
             <div className="w-screen h-screen flex items-center justify-center absolute top-0 left-0 -z-30">
                 <div>

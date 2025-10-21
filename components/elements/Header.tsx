@@ -26,7 +26,7 @@ const navs: {
 
 export function HeaderDesktop() {
     return(
-        <div className="hidden md:block w-full sticky left-0 top-0 z-50 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/20 border-y border-border/20 text-white font-bold">
+        <div className="hidden md:block w-full sticky left-0 top-0 z-50 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/15 border-y border-border/20 text-white font-bold">
             <div className=" w-full h-16 flex items-center justify-center">
                 <div className="flex items-center gap-8">
                     {navs.map((nav) => (
