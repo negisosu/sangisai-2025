@@ -1,6 +1,6 @@
-import { client } from "@/lib/client"
 import { News } from "@/types/response"
 import { NewsPreview } from "./NewsPreview"
+import { getNewsOne } from "@/lib/action"
 
 type NewsPreviewCointainerProps = {
     id: string
@@ -8,10 +8,7 @@ type NewsPreviewCointainerProps = {
 
 export async function NewsPreviewCointainer({ id }: NewsPreviewCointainerProps) {
 
-    const news = await client.get<News>({
-        endpoint: "news",
-        contentId: id
-    })
+    const news: News = await getNewsOne(id)
 
     return <NewsPreview news={news}/>
 }
