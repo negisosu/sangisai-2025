@@ -24,7 +24,7 @@ export function HomeMain() {
                     }}
                     >
                         <Image
-                        src={"/union/union_sann.png"}
+                        src={"/union/Union_sann.png"}
                         alt=""
                         width={1000}
                         height={1000}
@@ -44,7 +44,7 @@ export function HomeMain() {
                     }}
                     >
                         <Image
-                        src={"/union/union_gi.png"}
+                        src={"/union/Union_gi.png"}
                         alt=""
                         width={1000}
                         height={1000}
@@ -64,7 +64,7 @@ export function HomeMain() {
                     }}
                     >
                         <Image
-                        src={"/union/union_sai.png"}
+                        src={"/union/Union_sai.png"}
                         alt=""
                         width={1000}
                         height={1000}
