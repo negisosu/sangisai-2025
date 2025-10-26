@@ -16,7 +16,7 @@ export default function RootLayout({
   return (
     <html lang="ja" className=" overscroll-none">
       <body
-        className={`${zenKurenaido.className} w-screen overflow-x-hidden antialiased`}
+        className={`${zenKurenaido.className} w-screen overflow-x-hidden antialiased bg-black`}
       >
         <Background/>
         {children}

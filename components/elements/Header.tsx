@@ -1,32 +1,15 @@
 "use client"
 
+import { navs } from "@/lib/constants"
 import clsx from "clsx"
 import { Menu } from "lucide-react"
 import Image from "next/image"
 import Link from "next/link"
 import { useState } from "react"
 
-const navs: {
-    label: string,
-    url: string
-}[] = [
-    {
-        label: "ホーム",
-        url: "/"
-    },
-    {
-        label: "出店",
-        url: "/exhibition"
-    },
-    {
-        label: "アクセス",
-        url: "/access"
-    },
-]
-
 export function HeaderDesktop() {
     return(
-        <div className="hidden md:block w-full sticky left-0 top-0 z-50 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/15 border-y border-border/20 text-white font-bold">
+        <div className="hidden md:block w-full sticky left-0 top-0 z-50 bg-background/100 backdrop-blur supports-[backdrop-filter]:bg-black/20 border-y border-border/20 text-white font-bold">
             <div className=" w-full h-16 flex items-center justify-center">
                 <div className="flex items-center gap-8">
                     {navs.map((nav) => (
@@ -45,7 +28,7 @@ export function HeaderMobile() {
     const [open, setOpen] = useState(false)
 
     return(
-        <div className="md:hidden w-screen fixed top-0 z-50 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/20 border-y border-border/20 text-white font-bold">
+        <div className="md:hidden w-screen fixed z-50 bg-background/5 backdrop-blur supports-[backdrop-filter]:bg-black/20  border-y border-border/20 text-white font-bold">
             {/** ヘッダー */}
             <div className="h-16 flex items-center justify-between">
                 {/** ロゴ */}
