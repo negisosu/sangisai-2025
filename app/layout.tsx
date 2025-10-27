@@ -21,9 +21,8 @@ export default function RootLayout({
       >
         <Background/>
         {children}
+        <Script src="https://scripts.simpleanalyticscdn.com/latest.js"  />
       </body>
-      <Script src="https://scripts.simpleanalyticscdn.com/latest.js"  />
-      <script async src="https://scripts.simpleanalyticscdn.com/latest.js"></script>
     </html>
   );
 }
