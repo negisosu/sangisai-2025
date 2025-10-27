@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 import { Background } from "@/components/elements/Backgournd";
 import { zenKurenaido } from "@/lib/fonts";
+import Script from "next/script";
 
 export const metadata: Metadata = {
   title: "産技祭2025",
@@ -21,6 +22,7 @@ export default function RootLayout({
         <Background/>
         {children}
       </body>
+      <Script src="https://scripts.simpleanalyticscdn.com/latest.js"  />
     </html>
   );
 }
