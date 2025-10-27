@@ -23,6 +23,7 @@ export default function RootLayout({
         {children}
       </body>
       <Script src="https://scripts.simpleanalyticscdn.com/latest.js"  />
+      <script async src="https://scripts.simpleanalyticscdn.com/latest.js"></script>
     </html>
   );
 }
