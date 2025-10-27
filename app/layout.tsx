@@ -3,6 +3,7 @@ import "./globals.css";
 import { Background } from "@/components/elements/Backgournd";
 import { zenKurenaido } from "@/lib/fonts";
 import Script from "next/script";
+import { Providers } from "@/components/elements/providers";
 
 export const metadata: Metadata = {
   title: "産技祭2025",
@@ -20,8 +21,9 @@ export default function RootLayout({
         className={`${zenKurenaido.className} w-screen overflow-x-hidden antialiased bg-black`}
       >
         <Background/>
+        <Providers>
         {children}
-        <Script src="https://scripts.simpleanalyticscdn.com/latest.js"  />
+        </Providers>
       </body>
     </html>
   );
