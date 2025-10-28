@@ -12,7 +12,7 @@ export const navs: {
     },
     {
         label: "出店",
-        url: "/exhibition"
+        url: "/booth"
     },
     {
         label: "会場マップ",

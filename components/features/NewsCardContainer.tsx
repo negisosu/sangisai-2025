@@ -1,21 +1,19 @@
-import { apiFetch } from "@/lib/fetcher";
 import { NewsCard } from "./NewsCard";
-import { client } from "@/lib/client";
-import { News } from "@/types/response";
+import { getNews } from "@/lib/action";
 
 
 type NewsCardContainerProps = {
-    length?: number
+    limit?: number
     isMoreButton?: boolean
 }
 
-export async function NewsCardContainer({ length = 100, isMoreButton = true }: NewsCardContainerProps) {
+export async function NewsCardContainer({ limit = 100, isMoreButton = true }: NewsCardContainerProps) {
 
-    const news = await client.getAllContents<News>({
-        endpoint: "news",
-    })
+    const news = await getNews(limit)
+
+    console.log(news)
 
     return(
-        <NewsCard news={news.slice(0,length)} isMoreButton={isMoreButton}/>
+        <NewsCard news={news} isMoreButton={isMoreButton}/>
     )
 }

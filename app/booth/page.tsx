@@ -1,0 +1,28 @@
+import { HeaderDesktop, HeaderMobile } from "@/components/elements/Header"
+import { PageContent } from "@/components/elements/PageContent"
+import { PageTitle } from "@/components/elements/PageTitle"
+import { ScrollViewContainer } from "@/components/elements/ScrollViewContainer"
+import { BoothCardContainer } from "@/components/features/BoothCardContainer"
+
+export default async function Page({
+searchParams,
+}: {
+searchParams: Promise<{ [key: string]: string | undefined }>
+}) {
+const { query = '', tag = '' } = await searchParams
+
+return (
+    <>
+        <HeaderMobile/>
+        <PageTitle>
+            出店
+        </PageTitle>
+        <HeaderDesktop/>
+        <PageContent>
+            <ScrollViewContainer>
+                <BoothCardContainer query={query} tag={tag} />
+            </ScrollViewContainer>
+        </PageContent>
+    </>
+)
+}

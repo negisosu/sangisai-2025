@@ -62,6 +62,14 @@ T,
    * 本文
    */
   body: any
+  /**
+   * マップ番号
+   */
+  locationNumber: number
+  /**
+   * 階数
+   */
+  floor: number
 }>
 
 
