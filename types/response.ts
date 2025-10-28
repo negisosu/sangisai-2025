@@ -33,10 +33,6 @@ T,
    * 本文
    */
   body: any
-  /**
-   * タグ
-   */
-  tag?: ('飲食' | '物販')[]
 }>
 
 export type Booth<T='get'> = Structure<
@@ -70,6 +66,10 @@ T,
    * 階数
    */
   floor: number
+  /**
+   * タグ
+   */
+  tag?: ('飲食' | '物販')[]
 }>
 
 
