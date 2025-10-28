@@ -59,17 +59,13 @@ T,
    */
   body: any
   /**
-   * マップ番号
-   */
-  locationNumber: number
-  /**
    * 階数
    */
   floor: number
   /**
    * タグ
    */
-  tag?: ('飲食' | '物販')[]
+  tag?: ('飲食' | '物販' | '展示' | 'イベント')[]
 }>
 
 
