@@ -1,4 +1,3 @@
-
 import { ComingSoon } from "@/components/elements/ComingSoon";
 import { HeaderDesktop, HeaderMobile } from "@/components/elements/Header";
 import { PageContent } from "@/components/elements/PageContent";
@@ -11,23 +10,22 @@ import { chairpersonGreeting, principalGreeting } from "@/lib/constants";
 import { Suspense } from "react";
 
 export default function Home() {
-
   return (
     <>
-      <HeaderMobile/>
-      <HomeMain/>
-      <HeaderDesktop/>
+      <HeaderMobile />
+      <HomeMain />
+      <HeaderDesktop />
       <PageContent>
         <ScrollViewContainer>
-          <About/>
+          <About />
         </ScrollViewContainer>
         <ScrollViewContainer>
           <Suspense fallback={<></>}>
-            <NewsCardContainer length={5}/>
+            <NewsCardContainer length={5} />
           </Suspense>
         </ScrollViewContainer>
-        <ComingSoon/>
-        <ComingSoon/>
+        <ComingSoon />
+        <ComingSoon />
         {/* <ScrollViewContainer>
           <GreetingCard greeting={principalGreeting}/>
         </ScrollViewContainer>

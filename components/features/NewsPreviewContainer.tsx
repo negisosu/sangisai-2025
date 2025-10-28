@@ -1,14 +1,15 @@
-import { News } from "@/types/response"
-import { NewsPreview } from "./NewsPreview"
-import { getNewsOne } from "@/lib/action"
+import { News } from "@/types/response";
+import { NewsPreview } from "./NewsPreview";
+import { getNewsOne } from "@/lib/action";
 
 type NewsPreviewCointainerProps = {
-    id: string
-}
+  id: string;
+};
 
-export async function NewsPreviewCointainer({ id }: NewsPreviewCointainerProps) {
+export async function NewsPreviewCointainer({
+  id,
+}: NewsPreviewCointainerProps) {
+  const news: News = await getNewsOne(id);
 
-    const news: News = await getNewsOne(id)
-
-    return <NewsPreview news={news}/>
+  return <NewsPreview news={news} />;
 }
