@@ -1,4 +1,4 @@
-import { News } from "@/types/response";
+import { News } from "@/types";
 import { Card, CardContent, CardHeader, CardTitle } from "../ui/card";
 import "@/styles/news-content.css";
 

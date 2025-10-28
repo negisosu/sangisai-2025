@@ -1,6 +1,6 @@
 "use server";
 
-import { Booth, News } from "@/types/response";
+import { Booth, News } from "@/types";
 import { client } from "./client";
 
 const revalidateTime = Number(process.env.REVALIDATE_TIME) || 3600;

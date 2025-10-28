@@ -5,7 +5,7 @@ import { Card, CardContent, CardHeader, CardTitle } from "../ui/card";
 import Link from "next/link";
 import { Button } from "../ui/button";
 import { motion } from "framer-motion";
-import { News } from "@/types/response";
+import { News } from "@/types";
 
 type NewsCardProps = {
   news: News[];
