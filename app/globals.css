@@ -120,3 +120,11 @@
     @apply bg-background text-foreground;
   }
 }
+
+/* Firefox */
+html, body { scrollbar-width: none; }
+/* IE/Edge 旧 */
+html, body { -ms-overflow-style: none; }
+/* Chrome / Safari / Edge (Chromium) */
+html::-webkit-scrollbar,
+body::-webkit-scrollbar { display: none; }

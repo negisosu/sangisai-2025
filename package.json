@@ -12,6 +12,7 @@
     "lint:fix": "biome check --apply . && biome format --write ."
   },
   "dependencies": {
+    "@radix-ui/react-select": "^2.2.6",
     "@radix-ui/react-slot": "^1.2.3",
     "@react-google-maps/api": "^2.20.7",
     "@storybook/nextjs-vite": "^9.1.13",

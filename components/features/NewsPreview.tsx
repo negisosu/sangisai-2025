@@ -7,8 +7,6 @@ type NewsPreviewProps = {
 };
 
 export function NewsPreview({ news }: NewsPreviewProps) {
-  console.log(news);
-
   return (
     <Card>
       <CardHeader>

@@ -5,6 +5,8 @@ import { dotGothic } from "@/lib/fonts";
 import Link from "next/link";
 import { MapPin } from "lucide-react";
 import Image from "next/image";
+import { SelectTag } from "../elements/SelectTag";
+import { SelectFloor } from "../elements/SelectFloor";
 
 type BoothCardProps = {
   booths: Booth[];
@@ -20,12 +22,14 @@ export function BoothCard({ booths }: BoothCardProps) {
           出店一覧
         </CardTitle>
       </CardHeader>
-      <CardContent>
+      <CardContent className="md:space-y-8 space-y-4">
         <Search />
-        {/** タグ選択 */}
-        {/** 階数選択？ */}
+        <div className="w-full flex justify-between gap-4">
+          <SelectTag />
+          <SelectFloor />
+        </div>
         {/** 一覧 */}
-        <div className="grid md:grid-cols-3 sm:grid-cols-2 grid-cols-1 gap-4 py-8 sm:py-12 md:py-16 lg:py-24">
+        <div className="grid md:grid-cols-3 sm:grid-cols-2 grid-cols-1 gap-4">
           {booths.map((booth) => (
             <Link
               key={booth.id}
@@ -39,6 +43,7 @@ export function BoothCard({ booths }: BoothCardProps) {
                   alt=""
                   fill
                   className="object-cover"
+                  unoptimized
                 />
               </div>
               <div className="p-4 space-y-3">

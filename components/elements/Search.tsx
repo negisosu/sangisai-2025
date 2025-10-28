@@ -21,8 +21,12 @@ export function Search() {
 
   return (
     <div className="w-full">
+      <label className="p-2" htmlFor="search">
+        検索
+      </label>
       <input
         className="w-full border md:p-2 p-1 rounded-[0.5vw]"
+        id="search"
         placeholder="出店を検索"
         onChange={(e) => {
           handleSearch(e.target.value);

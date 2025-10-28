@@ -9,7 +9,9 @@ export default async function Page({
 }: {
   searchParams: Promise<{ [key: string]: string | undefined }>;
 }) {
-  const { query = "", tag = "" } = await searchParams;
+  const { query = "", tag = "", floor = "" } = await searchParams;
+
+  const floorNum = Number(floor);
 
   return (
     <>
@@ -18,7 +20,7 @@ export default async function Page({
       <HeaderDesktop />
       <PageContent>
         <ScrollViewContainer>
-          <BoothCardContainer query={query} tag={tag} />
+          <BoothCardContainer query={query} tag={tag} floor={floorNum} />
         </ScrollViewContainer>
       </PageContent>
     </>
