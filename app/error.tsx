@@ -6,27 +6,27 @@ import { Button } from "@/components/ui/button";
 import { dotGothic } from "@/lib/fonts";
 
 export default function AppError({
-error,
+  error,
 }: {
-error: Error & { digest?: string };
+  error: Error & { digest?: string };
 }) {
-useEffect(() => {
+  useEffect(() => {
     console.error(error);
-}, [error]);
+  }, [error]);
 
-const handleReturnHome = () => {
+  const handleReturnHome = () => {
     window.location.href = "/";
-};
+  };
 
-return (
+  return (
     <div
-    className={`${dotGothic.className} min-h-screen flex flex-col items-center justify-center p-4 gap-6`}
+      className={`${dotGothic.className} min-h-screen flex flex-col items-center justify-center p-4 gap-6`}
     >
-    <Frown className="w-20 h-20 text-destructive" />
-    <p className="text-xl md:text-2xl text-center">エラーが発生しました</p>
-    <Button size="lg" onClick={handleReturnHome}>
+      <Frown className="w-20 h-20 text-destructive" />
+      <p className="text-xl md:text-2xl text-center">エラーが発生しました</p>
+      <Button size="lg" onClick={handleReturnHome}>
         トップページに戻る
-    </Button>
+      </Button>
     </div>
-);
+  );
 }

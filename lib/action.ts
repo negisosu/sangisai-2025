@@ -72,7 +72,7 @@ export async function getBooths(
 ): Promise<Booth[]> {
   const offset = limit * (page - 1);
 
-  const tagFilter = tag != "" ? `tag[equals]${tag}` : "";
+  const tagFilter = tag != "" ? `tag[contains]${tag}` : "";
   const floorFilter = floor != 0 ? `[and]floor[equals]${String(floor)}` : "";
 
   console.log(tagFilter, floorFilter);
