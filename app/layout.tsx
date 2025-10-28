@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import "./globals.css";
 import { Background } from "@/components/elements/Backgournd";
 import { zenKurenaido } from "@/lib/fonts";
-import Script from "next/script";
 import { Providers } from "@/components/elements/providers";
 
 export const metadata: Metadata = {

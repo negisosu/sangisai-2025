@@ -11,7 +11,7 @@ export default function Page() {
       <PageTitle size="small">NEWS</PageTitle>
       <HeaderDesktop />
       <PageContent>
-        <Suspense fallback={<></>}>
+        <Suspense fallback={null}>
           <NewsCardContainer isMoreButton={false} />
         </Suspense>
       </PageContent>
