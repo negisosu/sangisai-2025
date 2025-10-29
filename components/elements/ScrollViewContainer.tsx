@@ -10,10 +10,7 @@ type ScrollViewContainerProps = {
 export function ScrollViewContainer({ children }: ScrollViewContainerProps) {
   return (
     <motion.div
-      initial={{
-        opacity: 0,
-        y: 100,
-      }}
+      initial={false}
       whileInView={{
         opacity: 1,
         y: 0,
@@ -26,6 +23,10 @@ export function ScrollViewContainer({ children }: ScrollViewContainerProps) {
       viewport={{
         amount: 0.5,
         once: true,
+      }}
+      style={{
+        opacity: 0,
+        y: 100,
       }}
     >
       {children}
