@@ -73,7 +73,15 @@ export async function getBooths(
   const offset = limit * (page - 1);
 
   const tagFilter = tag != "" ? `tag[contains]${tag}` : "";
-  const floorFilter = floor != 0 ? `[and]floor[equals]${String(floor)}` : "";
+  const floorFilter = floor != 0 ? `floor[equals]${String(floor)}` : "";
+
+  const filterArray = [
+    tagFilter != "" && tagFilter,
+    floorFilter != "" && floorFilter
+  ];
+
+  // 存在するフィルターのみを抽出して[and]で結合
+  const filters = filterArray.filter(Boolean).join('[and]');
 
   try {
     const booths = await client.getList<Booth>({
@@ -82,7 +90,7 @@ export async function getBooths(
         limit: limit,
         offset: offset,
         q: q,
-        filters: `${tagFilter}${floorFilter}`,
+        filters: filters,
       },
       customRequestInit,
     });

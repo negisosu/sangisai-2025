@@ -11,7 +11,7 @@ import {
 } from "../ui/select";
 import { BoothTag } from "@/types";
 
-const tags: BoothTag = ["飲食", "物販"];
+const tags: BoothTag = ["飲食", "物販", "展示", "イベント"];
 
 export function SelectTag() {
   const searchparams = useSearchParams();
