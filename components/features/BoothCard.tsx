@@ -1,3 +1,5 @@
+"use client";
+
 import { Booth } from "@/types";
 import { Search } from "../elements/Search";
 import { Card, CardContent, CardHeader, CardTitle } from "../ui/card";
