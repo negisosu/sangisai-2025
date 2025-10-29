@@ -22,7 +22,7 @@ type Structure<T, P> = T extends 'get'
   ? GetsType<{ id: string } & DateType & Required<P>>
   : Partial<DateType> & (T extends 'patch' ? Partial<P> : P);
 
-export type News<T='get'> = Structure<
+export type news<T='get'> = Structure<
 T,
 {
   /**
@@ -33,13 +33,9 @@ T,
    * 本文
    */
   body: any
-  /**
-   * タグ
-   */
-  tag?: ('飲食' | '物販')[]
 }>
 
-export type Booth<T='get'> = Structure<
+export type booth<T='get'> = Structure<
 T,
 {
   /**
@@ -62,28 +58,36 @@ T,
    * 本文
    */
   body: any
+  /**
+   * 階数
+   */
+  floor: number
+  /**
+   * タグ
+   */
+  tag?: ('飲食' | '物販' | '展示' | 'イベント')[]
 }>
 
 
 export interface EndPoints {
   get: {
-    'news': News<'get'>
-    'booth': Booth<'get'>
+    'news': news<'get'>
+    'booth': booth<'get'>
   }
   gets: {
-    'news': News<'gets'>
-    'booth': Booth<'gets'>
+    'news': news<'gets'>
+    'booth': booth<'gets'>
   }
   post: {
-    'news': News<'post'>
-    'booth': Booth<'post'>
+    'news': news<'post'>
+    'booth': booth<'post'>
   }
   put: {
-    'news': News<'put'>
-    'booth': Booth<'put'>
+    'news': news<'put'>
+    'booth': booth<'put'>
   }
   patch: {
-    'news': News<'patch'>
-    'booth': Booth<'patch'>
+    'news': news<'patch'>
+    'booth': booth<'patch'>
   }
 }

@@ -1,1 +1,0 @@
-{"apiFields":[{"fieldId":"title","name":"タイトル","kind":"text","required":true},{"fieldId":"body","name":"本文","kind":"richEditorV2","required":true},{"fieldId":"tag","name":"タグ","kind":"select","required":false,"selectItems":[{"id":"rXkzgSjTrQ","value":"飲食"},{"id":"9lYYBCqh78","value":"物販"}],"selectInitialValue":[],"multipleSelect":true}],"customFields":[]}

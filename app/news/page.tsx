@@ -5,18 +5,16 @@ import { NewsCardContainer } from "@/components/features/NewsCardContainer";
 import { Suspense } from "react";
 
 export default function Page() {
-    return(
-        <>
-        <HeaderMobile/>
-        <PageTitle size="small">
-            NEWS
-        </PageTitle>
-        <HeaderDesktop/>
-        <PageContent>
-            <Suspense fallback={<></>}>
-                <NewsCardContainer isMoreButton={false}/>
-            </Suspense>
-        </PageContent>
-        </>
-    )
+  return (
+    <>
+      <HeaderMobile />
+      <PageTitle size="small">NEWS</PageTitle>
+      <HeaderDesktop />
+      <PageContent>
+        <Suspense fallback={null}>
+          <NewsCardContainer isMoreButton={false} />
+        </Suspense>
+      </PageContent>
+    </>
+  );
 }
