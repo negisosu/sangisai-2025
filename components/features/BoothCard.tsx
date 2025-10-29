@@ -1,5 +1,3 @@
-"use client";
-
 import { Booth } from "@/types";
 import { Search } from "../elements/Search";
 import { Card, CardContent, CardHeader, CardTitle } from "../ui/card";
@@ -7,8 +5,7 @@ import { dotGothic } from "@/lib/fonts";
 import Link from "next/link";
 import { MapPin } from "lucide-react";
 import Image from "next/image";
-import { SelectTag } from "../elements/SelectTag";
-import { SelectFloor } from "../elements/SelectFloor";
+import { BoothCardInputs } from "./BoothCardInputs";
 
 type BoothCardProps = {
   booths: Booth[];
@@ -25,11 +22,7 @@ export function BoothCard({ booths }: BoothCardProps) {
         </CardTitle>
       </CardHeader>
       <CardContent className="md:space-y-8 space-y-4">
-        <Search />
-        <div className="w-full flex justify-between gap-4">
-          <SelectTag />
-          <SelectFloor />
-        </div>
+        <BoothCardInputs />
         {/** 一覧 */}
         <div className="grid md:grid-cols-3 sm:grid-cols-2 grid-cols-1 gap-4">
           {booths.map((booth) => (
@@ -59,13 +52,6 @@ export function BoothCard({ booths }: BoothCardProps) {
                 <div className="flex items-center gap-1 text-sm">
                   <MapPin className="w-4 h-4" />
                   <span>{booth.location}</span>
-                </div>
-                {/* 本文の一部 */}
-                <div className="md:block hidden">
-                  <div
-                    className="md:text-sm text-xs line-clamp-3 text-muted-foreground"
-                    dangerouslySetInnerHTML={{ __html: booth.body }}
-                  />
                 </div>
               </div>
             </Link>

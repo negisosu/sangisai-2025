@@ -3,6 +3,7 @@ import { PageContent } from "@/components/elements/PageContent";
 import { PageTitle } from "@/components/elements/PageTitle";
 import { ScrollViewContainer } from "@/components/elements/ScrollViewContainer";
 import { BoothCardContainer } from "@/components/features/BoothCardContainer";
+import { Suspense } from "react";
 
 export default async function Page({
   searchParams,
@@ -19,9 +20,11 @@ export default async function Page({
       <PageTitle>出店</PageTitle>
       <HeaderDesktop />
       <PageContent>
-        <ScrollViewContainer>
-          <BoothCardContainer query={query} tag={tag} floor={floorNum} />
-        </ScrollViewContainer>
+        <Suspense>
+          <ScrollViewContainer>
+            <BoothCardContainer query={query} tag={tag} floor={floorNum} />
+          </ScrollViewContainer>
+        </Suspense>
       </PageContent>
     </>
   );

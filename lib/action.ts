@@ -75,8 +75,6 @@ export async function getBooths(
   const tagFilter = tag != "" ? `tag[contains]${tag}` : "";
   const floorFilter = floor != 0 ? `[and]floor[equals]${String(floor)}` : "";
 
-  console.log(tagFilter, floorFilter);
-
   try {
     const booths = await client.getList<Booth>({
       endpoint: "booth",
