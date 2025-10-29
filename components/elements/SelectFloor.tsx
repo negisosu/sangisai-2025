@@ -36,7 +36,10 @@ export function SelectFloor() {
   return (
     <div className="w-full">
       <label className="p-2">階層選択</label>
-      <Select onValueChange={(e) => handleSelect(e)}>
+      <Select
+        onValueChange={(e) => handleSelect(e)}
+        defaultValue={searchparams.get("floor")?.toString()}
+      >
         <SelectTrigger className="w-full">
           <SelectValue placeholder="階層を選択" />
         </SelectTrigger>

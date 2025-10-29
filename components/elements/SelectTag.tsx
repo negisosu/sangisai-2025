@@ -35,7 +35,10 @@ export function SelectTag() {
   return (
     <div className="w-full">
       <label className="p-2">タグ選択</label>
-      <Select onValueChange={(e) => handleSelect(e)}>
+      <Select
+        onValueChange={(e) => handleSelect(e)}
+        defaultValue={searchparams.get("tag")?.toString()}
+      >
         <SelectTrigger className="w-full">
           <SelectValue placeholder="タグを選択" />
         </SelectTrigger>
