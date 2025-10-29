@@ -113,7 +113,7 @@
   background-color: #f3f4f6;
   padding: 0.125rem 0.25rem;
   border-radius: 0.25rem;
-  font-family: 'Courier New', Courier, monospace;
+  font-family: "Courier New", Courier, monospace;
   font-size: 0.875em;
   color: #dc2626;
 }
@@ -161,6 +161,7 @@
 
 /* 画像 */
 .news-content img {
+  width: 100%;
   max-width: 100%;
   height: auto;
   border-radius: 0.5rem;
@@ -172,15 +173,15 @@
   .news-content h1 {
     font-size: 1.25rem;
   }
-  
+
   .news-content h2 {
     font-size: 1.125rem;
   }
-  
+
   .news-content h3 {
     font-size: 1rem;
   }
-  
+
   .news-content ul,
   .news-content ol {
     padding-left: 1.25rem;
