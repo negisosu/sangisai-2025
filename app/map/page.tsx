@@ -9,7 +9,7 @@ export default async function Page({
 }: {
   searchParams: Promise<{ [key: string]: string | undefined }>;
 }) {
-  const { floor = "" } = await searchParams;
+  const { floor = "1" } = await searchParams;
 
   const floorNum = Number(floor);
 
