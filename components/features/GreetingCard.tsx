@@ -22,15 +22,6 @@ export function GreetingCard({ greeting }: GreetingCardProps) {
         </CardTitle>
       </CardHeader>
       <CardContent className="space-y-8 lg:text-2xl md:text-xl text-lg">
-        <div className="w-full flex items-center justify-center">
-          <Image
-            src={greeting.imageUrl}
-            alt=""
-            width={1000}
-            height={1000}
-            className="md:w-[60%] w-[80%] h-auto border"
-          />
-        </div>
         <div className="lg:space-y-4 md:space-y-2 sm:space-y-2 space-y-1">
           {greeting.body.map((item, i) => (
             <div key={i}>{item}</div>
