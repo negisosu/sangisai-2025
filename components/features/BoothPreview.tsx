@@ -2,6 +2,7 @@ import { Booth } from "@/types";
 import { Card, CardContent, CardHeader, CardTitle } from "../ui/card";
 import Image from "next/image";
 import { MapPin } from "lucide-react";
+import Link from "next/link";
 
 type BoothPreviewProps = {
   booth: Booth;
@@ -25,10 +26,15 @@ export function BoothPreview({ booth }: BoothPreviewProps) {
           {booth.boothName}
         </CardTitle>
         <div className="lg:text-xl md:text-lg text-sm">{booth.groupName}</div>
-        <div className="flex items-center gap-1 lg:text-xl md:text-lg text-sm">
+        <Link
+          href={`/map?floor=${booth.floor}`}
+          className="flex items-center gap-1 lg:text-xl md:text-lg text-sm"
+        >
           <MapPin className="w-4 h-4" />
-          <span>{booth.location}</span>
-        </div>
+          <span className="text-blue-500 hover:text-blue-400 hover:underline">
+            {booth.location}
+          </span>
+        </Link>
       </CardHeader>
       <CardContent>
         <div

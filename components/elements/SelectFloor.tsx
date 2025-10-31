@@ -11,9 +11,13 @@ import {
 } from "../ui/select";
 import { BoothTag } from "@/types";
 
-const floors: number[] = [1, 2, 3, 4, 5, 6, 7];
+const floors: number[] = [1, 2, 3, 4, 5, 6];
 
-export function SelectFloor() {
+type SelectFloorProps = {
+  isNothing?: boolean;
+};
+
+export function SelectFloor({ isNothing = true }: SelectFloorProps) {
   const searchparams = useSearchParams();
   const pathname = usePathname();
   const router = useRouter();
@@ -38,14 +42,14 @@ export function SelectFloor() {
       <label className="p-2">階層選択</label>
       <Select
         onValueChange={(e) => handleSelect(e)}
-        defaultValue={searchparams.get("floor")?.toString()}
+        defaultValue={isNothing ? searchparams.get("floor")?.toString() : "1"}
       >
         <SelectTrigger className="w-full">
           <SelectValue placeholder="階層を選択" />
         </SelectTrigger>
         <SelectContent>
           <SelectGroup>
-            <SelectItem value="none">なし</SelectItem>
+            {isNothing && <SelectItem value="none">なし</SelectItem>}
             {floors.map((floor) => (
               <SelectItem key={floor} value={String(floor)}>
                 {floor}F

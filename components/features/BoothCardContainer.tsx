@@ -12,7 +12,7 @@ export async function BoothCardContainer({
   tag,
   floor,
 }: BoothCardContainerProps) {
-  const booths = await getBooths(100, 1, query, tag, floor);
+  const booths = await getBooths(100, 1, query, tag, floor, true);
 
   return <BoothCard booths={booths} />;
 }
