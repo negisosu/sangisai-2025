@@ -2,15 +2,24 @@ import { ComingSoon } from "@/components/elements/ComingSoon";
 import { HeaderDesktop, HeaderMobile } from "@/components/elements/Header";
 import { PageContent } from "@/components/elements/PageContent";
 import { PageTitle } from "@/components/elements/PageTitle";
+import { MapCardContainer } from "@/components/features/MapCardContainer";
 
-export default function Page() {
+export default async function Page({
+  searchParams,
+}: {
+  searchParams: Promise<{ [key: string]: string | undefined }>;
+}) {
+  const { floor = "" } = await searchParams;
+
+  const floorNum = Number(floor);
+
   return (
     <>
       <HeaderMobile />
       <PageTitle>会場マップ</PageTitle>
       <HeaderDesktop />
       <PageContent>
-        <ComingSoon />
+        <MapCardContainer floor={floorNum} />
       </PageContent>
     </>
   );

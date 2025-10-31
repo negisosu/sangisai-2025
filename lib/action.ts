@@ -69,6 +69,7 @@ export async function getBooths(
   q: string = "",
   tag: string = "",
   floor: number = 0,
+  isMapSort: boolean = false
 ): Promise<Booth[]> {
   const offset = limit * (page - 1);
 
@@ -91,6 +92,7 @@ export async function getBooths(
         offset: offset,
         q: q,
         filters: filters,
+        orders: isMapSort ? "mapNumber" : ""
       },
       customRequestInit,
     });
