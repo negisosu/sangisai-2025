@@ -38,7 +38,6 @@ export function BoothCard({ booths }: BoothCardProps) {
                   alt=""
                   fill
                   className="object-cover"
-                  unoptimized
                 />
               </div>
               <div className="p-4 space-y-3">

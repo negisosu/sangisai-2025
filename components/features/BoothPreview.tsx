@@ -19,7 +19,6 @@ export function BoothPreview({ booth }: BoothPreviewProps) {
             width={1000}
             height={1000}
             className="lg:w-[50%] md:w-[60%] sm:w-[70%] w-[80%] h-auto"
-            unoptimized
           />
         </div>
         <CardTitle className="text-lg sm:text-xl md:text-2xl lg:text-3xl font-semibold leading-tight">
